@@ -1,0 +1,25 @@
+# Local environments and Python caches
+.venv/
+.local-deps/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local research data, reports, backups and generated models
+/backups/
+/codebases/
+/models/
+/models_grouped_eval/
+/orgs/
+/outputs/
+/outputs_grouped_eval/
+*.pkl
+*.pt
+*.joblib
+remediation_feedback.json
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
